@@ -1,0 +1,22 @@
+Sum of Total Spent,Column Labels,,,,,Row Labels,Sum of Quantity,,Row Labels,Sum of Total Spent,,,Row Labels,Sum of Total Spent,,,
+Row Labels,In-store,NOT DEFINED,Takeaway,Grand Total,,Cake,4230,,In-store,27176,,,January,7766.5,,,
+April,2285,2926.5,2380.5,7592,,Coffee,3904,,NOT DEFINED,35377.5,,,February,6987,,Row Labels,Sum of Total Spent
+August,2185.5,3008.5,2140.5,7334.5,,Cookie,3608,,Takeaway,26552.5,,,March,7693,,Sunday,12885
+December,2282.5,3058,2153.5,7494,,Juice,3503,,Grand Total,89106,,,April,7592,,Monday,12678.5
+February,2153.5,2733.5,2100,6987,,Salad,3828,,,,,,May,7261.5,,Tuesday,12685
+January,2430,2864.5,2472,7766.5,,Sandwich,4133,,,,,,June,7775.5,,Wednesday,12450
+July,2131.5,2790.5,2206,7128,,Smoothie,3336,,,,,,July,7128,,Thursday,12985.5
+June,2511,2987,2277.5,7775.5,,Tea,3650,,,,,,August,7334.5,,Friday,12888.5
+March,2269,3154.5,2269.5,7693,,Grand Total,30192,,,,,,September,7051.5,,Saturday,12533.5
+May,2113.5,2982.5,2165.5,7261.5,,,,,,,,,October,7685,,Grand Total,89106
+November,2335,2738.5,2264,7337.5,,,,,,,,,November,7337.5,,,
+October,2309,3333,2043,7685,,,,,,,,,December,7494,,,
+September,2170.5,2800.5,2080.5,7051.5,,,Row Labels,Count of Transaction ID,Sum of Price Per Unit,Sum of Quantity,,,Grand Total,89106,,,
+Grand Total,27176,35377.5,26552.5,89106,,,In-store,3009,8939,9141,,,,,,,
+,,,,,,,NOT DEFINED,3956,11705,11907,,,,,,,
+Row Labels,Sum of Quantity,,,,,,Takeaway,3016,8768,9144,,,,,,,
+Cash,6841,,,,,,Grand Total,9981,29412,30192,,,,,,,
+Credit Card,6854,,,,,,,,,,,,,,,,
+Digital Wallet,6936,,,,,,,,,,,,,,,,
+NOT DEFINED,9561,,,,,,,,,,,,,,,,
+Grand Total,30192,,,,,,,,,,,,,,,,
